@@ -1,0 +1,2 @@
+Hello from my first branch!
+This is a practice file for learning Git.

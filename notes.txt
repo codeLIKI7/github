@@ -1,0 +1,7 @@
+These are my learning notes for Git.
+Branches let you work on features without affecting the main code.
+
+Updated Notes:
+- A pull request is a way to propose changes to a repository.
+- You create a branch, make changes, and then open a PR to merge it into main.
+- Team members can review your code before it gets merged.

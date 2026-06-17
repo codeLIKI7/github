@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Employee Portal</h1>
+    <p>Manage your team details with ease</p>
+  </header>
+
+  <main>
+    <!-- Add Employee Form -->
+    <section class="form-section">
+      <h2>Add Employee</h2>
+      <form id="employeeForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="empId">Employee ID</label>
+            <input type="text" id="empId" placeholder="e.g. EMP001" required />
+          </div>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g. John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="e.g. john@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="department">Department</label>
+            <select id="department" required>
+              <option value="">-- Select --</option>
+              <option>Engineering</option>
+              <option>Marketing</option>
+              <option>HR</option>
+              <option>Finance</option>
+              <option>Sales</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="role">Role</label>
+            <input type="text" id="role" placeholder="e.g. Software Engineer" required />
+          </div>
+          <div class="form-group">
+            <label for="salary">Salary (₹)</label>
+            <input type="number" id="salary" placeholder="e.g. 50000" required />
+          </div>
+        </div>
+        <button type="submit">Add Employee</button>
+      </form>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+      <input type="text" id="searchInput" placeholder="Search by name, ID or department..." />
+    </section>
+
+    <!-- Employee Table -->
+    <section class="table-section">
+      <h2>Employee List <span id="empCount" class="badge">0</span></h2>
+      <div class="table-wrapper">
+        <table id="employeeTable">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Department</th>
+              <th>Role</th>
+              <th>Salary (₹)</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr id="emptyRow">
+              <td colspan="7" class="empty-msg">No employees added yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
